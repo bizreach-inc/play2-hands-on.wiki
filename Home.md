@@ -52,4 +52,4 @@ Play2 + Slickを使ってWebアプリケーションを作成するハンズオ�
 [[File:https://codebreak.com/git/shimamoto/play2-hands-on/commit/master/raw/?path=images%2Fflow.png]]
 
 ----
-[[プロジェクトの作成へ進む>>|01.プロジェクトの作成]]
+[[プロジェクトの作成へ進む＞|01.プロジェクトの作成]]
