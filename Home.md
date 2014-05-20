@@ -49,7 +49,7 @@ Play2 + Slickを使ってWebアプリケーションを作成するハンズオ�
 * ユーザ情報を編集する
 * ユーザを削除する
 
-[[File:https://codebreak.com/git/shimamoto/play2-hands-on/commit/master/raw/?path=images%2Fflow.png]]
+[[images/flow.png]]
 
 ----
 [[プロジェクトの作成へ進む＞|01.プロジェクトの作成]]
